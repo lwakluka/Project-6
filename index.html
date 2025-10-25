@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css">
+  <title>Fake Store</title>
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- HEADER -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-20 transition-all duration-500">
+    <nav
+      class="flex items-center justify-between p-4 px-6 md:px-12 bg-gradient-to-r from-indigo-700 via-indigo-800 to-indigo-900 bg-opacity-70 backdrop-blur-md shadow-md">
+      <div class="text-white text-3xl font-bold tracking-tighter">Fake Store</div>
+
+      <!-- Desktop Menu -->
+      <ul id="desktopMenu" class="hidden md:flex space-x-6 text-md font-medium text-white">
+        <li><a href="index.html" class="hover:text-indigo-300 transition">Home</a></li>
+        <li><a href="fakestore.html" class="hover:text-indigo-300 transition">Store</a></li>
+        <li><a href="about.html" class="hover:text-indigo-300 transition">About</a></li>
+        <li><a href="contact.html" class="hover:text-indigo-300 transition">Contact</a></li>
+        <li><a href="blog.html" class="hover:text-indigo-300 transition">Blog</a></li>
+      </ul>
+
+      <!-- Mobile icons -->
+      <div class="flex md:hidden space-x-4 text-white items-center">
+        <ion-icon id="menuBtn" size="large" name="reorder-three-outline" class="cursor-pointer hover:text-indigo-300"></ion-icon>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu"
+      class="hidden flex-col bg-indigo-900 bg-opacity-95 text-white space-y-4 p-6 md:hidden text-center animate__animated animate__fadeInDown">
+      <a href="index.html" class="block hover:text-indigo-300">Home</a>
+      <a href="fakestore.html" class="block hover:text-indigo-300">Store</a>
+      <a href="about.html" class="block hover:text-indigo-300">About</a>
+      <a href="contact.html" class="block hover:text-indigo-300">Contact</a>
+      <a href="blog.html" class="block hover:text-indigo-300">Blog</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section>
+    <div class="relative isolate overflow-hidden bg-gray-900 py-24 sm:py-32">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&crop=focalpoint&fp-y=.8&w=2830&h=1500&q=80&blend=111827&sat=-100&exp=15&blend-mode=multiply" alt="" class="absolute inset-0 -z-10 size-full object-cover object-right md:object-center" />
+        <div aria-hidden="true" class="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+        </div>
+        <div aria-hidden="true" class="absolute -top-52 left-1/2 -z-10 -translate-x-1/2 transform-gpu blur-3xl sm:-top-112 sm:ml-16 sm:translate-x-0">
+            <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="aspect-1097/845 w-274.25 bg-linear-to-tr from-[#ff4694] to-[#776fff] opacity-20"></div>
+        </div>
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+            <div class="mx-auto max-w-2xl lg:mx-0">
+            <h2 class="text-6xl font-medium tracking-tighter text-white sm:text-8xl">Shop with Us</h2>
+            <p class="mt-8 text-lg font-medium text-pretty text-gray-300 sm:text-xl/8">Anim aute id magna aliqua ad ad non deserunt sunt. Qui irure qui lorem cupidatat commodo. Elit sunt amet fugiat veniam occaecat fugiat.</p>
+            </div>
+            <div class="mx-auto mt-10 max-w-2xl lg:mx-0 lg:max-w-none">
+            <div class="grid grid-cols-2 gap-x-8 gap-y-6 text-base/7 font-semibold text-white sm:grid-cols-2 md:flex lg:gap-x-10">
+                <a href="#">Open roles <span aria-hidden="true">&rarr;</span></a>
+                <a href="#">Internship program <span aria-hidden="true">&rarr;</span></a>
+                <a href="#">Our values <span aria-hidden="true">&rarr;</span></a>
+                <a href="#">Meet our leadership <span aria-hidden="true">&rarr;</span></a>
+            </div>
+            <dl class="mt-16 grid grid-cols-2 gap-8 sm:mt-20 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="flex flex-col-reverse gap-1">
+                <dt class="text-base/7 text-gray-300">Offices worldwide</dt>
+                <dd class="text-4xl font-semibold tracking-tight text-white">12</dd>
+                </div>
+                <div class="flex flex-col-reverse gap-1">
+                <dt class="text-base/7 text-gray-300">Full-time colleagues</dt>
+                <dd class="text-4xl font-semibold tracking-tight text-white">300+</dd>
+                </div>
+                <div class="flex flex-col-reverse gap-1">
+                <dt class="text-base/7 text-gray-300">Hours per week</dt>
+                <dd class="text-4xl font-semibold tracking-tight text-white">40</dd>
+                </div>
+                <div class="flex flex-col-reverse gap-1">
+                <dt class="text-base/7 text-gray-300">Paid time off</dt>
+                <dd class="text-4xl font-semibold tracking-tight text-white">Unlimited</dd>
+                </div>
+            </dl>
+            </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products"
+    class="flex flex-col justify-center items-center mx-auto max-w-7xl px-6 lg:px-8 gap-20 py-20 fade-in">
+    <h2 class="text-4xl font-bold tracking-tighter text-gray-900 sm:text-5xl">Our Featured Products</h2>
+
+    <div class="flex flex-col gap-10 justify-between w-full mb-10 items-center">
+      <!-- Search -->
+      <input type="text" id="searchInput" placeholder="Search products..."
+        class="border border-gray-300 h-12 rounded-2xl pl-5 w-full md:w-1/2 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition" />
+
+      <!-- Categories -->
+      <div class="m-4 flex justify-center flex-wrap gap-4">
+        <button class="category-button bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition"
+          data-category="all">All</button>
+        <button class="category-button bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition"
+          data-category="men's clothing">Men's</button>
+        <button class="category-button bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition"
+          data-category="women's clothing">Women's</button>
+        <button class="category-button bg-indigo-600 text-white px-5 py-2 rounded-full hover:bg-indigo-700 transition"
+          data-category="jewelery">Jewelry</button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="productGrid"
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 w-full transition-all duration-700">
+      <!-- Products appear here -->
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer
+    class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-indigo-700 text-white py-10 px-6 md:px-12 fade-in text-center md:text-left">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h3 class="text-2xl font-semibold mb-2">Fake Store</h3>
+        <p class="text-gray-300">Your one-stop shop for quality and trust.</p>
+      </div>
+
+      <ul class="flex space-x-6 text-md font-medium">
+        <li><a href="index.html" class="hover:text-indigo-300 transition">Home</a></li>
+        <li><a href="fakestore.html" class="hover:text-indigo-300 transition">Store</a></li>
+        <li><a href="about.html" class="hover:text-indigo-300 transition">About</a></li>
+        <li><a href="contact.html" class="hover:text-indigo-300 transition">Contact</a></li>
+        <li><a href="blog.html" class="hover:text-indigo-300 transition">Blog</a></li>
+      </ul>
+
+      <div class="flex space-x-4 text-2xl">
+        <ion-icon name="logo-facebook" class="hover:text-indigo-300 transition"></ion-icon>
+        <ion-icon name="logo-twitter" class="hover:text-indigo-300 transition"></ion-icon>
+        <ion-icon name="logo-instagram" class="hover:text-indigo-300 transition"></ion-icon>
+      </div>
+    </div>
+
+    <div class="mt-6 text-gray-400 text-sm text-center border-t border-gray-600 pt-4">
+      &copy; 2025 Fake Store. All rights reserved.
+    </div>
+  </footer>
+
+    <!-- ICONS + SCRIPT -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+html {
+      scroll-behavior: smooth;
+    }
+
+    /* Fade-in animations */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in {
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .fade-in-delay {
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .fade-in-late {
+      animation: fadeInUp 1.4s ease forwards;
+    }
+
+    /* Navbar shadow on scroll */
+    .scrolled {
+      background: rgba(67, 56, 202, 0.9);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.4s ease;
+    }
+    
